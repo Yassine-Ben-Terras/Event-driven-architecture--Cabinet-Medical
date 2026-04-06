@@ -88,7 +88,7 @@ Elle comprend :
 - Kafka interne Docker : `kafka:29092`
 - Kafka accès machine locale : `localhost:9092`
 - Kafka UI : http://localhost:8088/
-- AKHQ : http://localhost:8087/ui/local/node
+- AKHQ : http://localhost:8087/
 
 ---
 
@@ -97,7 +97,7 @@ Elle comprend :
 #### Depuis les microservices (dans Docker)
 
 ```properties
-spring.kafka.bootstrap-servers=kafka:9092
+spring.kafka.bootstrap-servers=kafka:29092
 ```
 # Kafka Cheat Sheet - Spring Boot Project
 
