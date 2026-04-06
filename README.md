@@ -85,8 +85,8 @@ Elle comprend :
 
 ### Ports exposés
 
-- Kafka interne Docker : `kafka:9092`
-- Kafka accès machine locale : `localhost:29092`
+- Kafka interne Docker : `kafka:29092`
+- Kafka accès machine locale : `localhost:9092`
 - Kafka UI : http://localhost:8088/
 - AKHQ : http://localhost:8087/ui/local/node
 
