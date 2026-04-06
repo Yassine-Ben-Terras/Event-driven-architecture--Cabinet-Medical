@@ -1,0 +1,180 @@
+﻿[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] CabinetMedicalTp4EDA                                               [pom]
+[INFO] api-gateway                                                        [jar]
+[INFO] patient-service                                                    [jar]
+[INFO] medecin-service                                                    [jar]
+[INFO] rendezvous-service                                                 [jar]
+[INFO] consultation-service                                               [jar]
+[INFO] dossier-service                                                    [jar]
+[INFO] billing-service                                                    [jar]
+[INFO] 
+[INFO] ------------------< ma.fsr.eda:CabinetMedicalTp4EDA >-------------------
+[INFO] Building CabinetMedicalTp4EDA 1.0.0-SNAPSHOT                       [1/8]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ CabinetMedicalTp4EDA ---
+[INFO] 
+[INFO] -----------------------< ma.fsr.eda:api-gateway >-----------------------
+[INFO] Building api-gateway 1.0.0-SNAPSHOT                                [2/8]
+[INFO]   from api-gateway\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ api-gateway ---
+[INFO] Deleting C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\api-gateway\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api-gateway ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ api-gateway ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ api-gateway ---
+[INFO] skip non existing resourceDirectory C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\api-gateway\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ api-gateway ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ api-gateway ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ api-gateway ---
+[INFO] Building jar: C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\api-gateway\target\api-gateway-1.0.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.9:repackage (repackage) @ api-gateway ---
+[INFO] Replacing main artifact C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\api-gateway\target\api-gateway-1.0.0-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\api-gateway\target\api-gateway-1.0.0-SNAPSHOT.jar.original
+[INFO] 
+[INFO] ---------------------< ma.fsr.eda:patient-service >---------------------
+[INFO] Building patient-service 1.0.0-SNAPSHOT                            [3/8]
+[INFO]   from patient-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ patient-service ---
+[INFO] Deleting C:\Users\ayoub\Desktop\CabinetMedicalT_EDA\patient-service\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ patient-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ patient-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[23,24] cannot find symbol
+  symbol:   method getDateCreation()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[22,24] cannot find symbol
+  symbol:   method getGenre()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[21,24] cannot find symbol
+  symbol:   method getTelephone()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[20,24] cannot find symbol
+  symbol:   method getDateNaissance()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[19,24] cannot find symbol
+  symbol:   method getNom()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[18,24] cannot find symbol
+  symbol:   method getId()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[25,52] cannot find symbol
+  symbol:   method getEventId()
+  location: variable event of type ma.fsr.eda.patientservice.event.dto.PatientCreatedEvent
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[24,20] cannot find symbol
+  symbol:   method getNom()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[24,48] cannot find symbol
+  symbol:   method getNom()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[27,20] cannot find symbol
+  symbol:   method getTelephone()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[27,54] cannot find symbol
+  symbol:   method getTelephone()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[30,20] cannot find symbol
+  symbol:   method getDateNaissance()
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[34,16] cannot find symbol
+  symbol:   method setDateCreation(java.time.LocalDateTime)
+  location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[INFO] 13 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for CabinetMedicalTp4EDA 1.0.0-SNAPSHOT:
+[INFO] 
+[INFO] CabinetMedicalTp4EDA ............................... SUCCESS [  0.251 s]
+[INFO] api-gateway ........................................ SUCCESS [  8.395 s]
+[INFO] patient-service .................................... FAILURE [  2.151 s]
+[INFO] medecin-service .................................... SKIPPED
+[INFO] rendezvous-service ................................. SKIPPED
+[INFO] consultation-service ............................... SKIPPED
+[INFO] dossier-service .................................... SKIPPED
+[INFO] billing-service .................................... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.543 s
+[INFO] Finished at: 2026-03-29T13:41:50Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project patient-service: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[23,24] cannot find symbol
+[ERROR]   symbol:   method getDateCreation()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[22,24] cannot find symbol
+[ERROR]   symbol:   method getGenre()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[21,24] cannot find symbol
+[ERROR]   symbol:   method getTelephone()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[20,24] cannot find symbol
+[ERROR]   symbol:   method getDateNaissance()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[19,24] cannot find symbol
+[ERROR]   symbol:   method getNom()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[18,24] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/event/producer/PatientEventProducer.java:[25,52] cannot find symbol
+[ERROR]   symbol:   method getEventId()
+[ERROR]   location: variable event of type ma.fsr.eda.patientservice.event.dto.PatientCreatedEvent
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[24,20] cannot find symbol
+[ERROR]   symbol:   method getNom()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[24,48] cannot find symbol
+[ERROR]   symbol:   method getNom()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[27,20] cannot find symbol
+[ERROR]   symbol:   method getTelephone()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[27,54] cannot find symbol
+[ERROR]   symbol:   method getTelephone()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[30,20] cannot find symbol
+[ERROR]   symbol:   method getDateNaissance()
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] /C:/Users/ayoub/Desktop/CabinetMedicalT_EDA/patient-service/src/main/java/ma/fsr/eda/patientservice/service/PatientService.java:[34,16] cannot find symbol
+[ERROR]   symbol:   method setDateCreation(java.time.LocalDateTime)
+[ERROR]   location: variable patient of type ma.fsr.eda.patientservice.model.Patient
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :patient-service
+
