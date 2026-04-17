@@ -1,7 +1,7 @@
 # TP4 – Architecture Event-Driven (EDA) avec Kafka
 ## Gestion d’un Cabinet Médical
 
-Master IPS — Module : Systèmes Distribués Basés sur les Microservices  
+Master IPS , Module : Systèmes Distribués Basés sur les Microservices  
 
 ---
 
