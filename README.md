@@ -1,9 +1,7 @@
 # TP4 – Architecture Event-Driven (EDA) avec Kafka
 ## Gestion d’un Cabinet Médical
 
-Cours assuré par : Jaouad OUHSSAINE  
 Master IPS — Module : Systèmes Distribués Basés sur les Microservices  
-Contact : jaouad.ouhs@gmail.com | jaouad_ouhssaine@um5.ac.ma
 
 ---
 
